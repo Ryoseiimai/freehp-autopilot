@@ -5,4 +5,4 @@ collect ジョブが6時間ごとに一次情報を集めて要約したもの�
 ## 検索（Google 検索セントラルなど）
 
 - [ローカルビジネスの構造化データで営業時間や住所をGoogleに伝える](seo/2026-09-27-local-business-structured-data.md)（Google 検索セントラル・2026-09-12）
-- [Google公式SEOスターターガイドの要点](seo/2026-09-27-google-seo-starter-guide.md)（Google 検索セントラル・2025-12-18）
+- 【古い】[Google公式SEOスターターガイドの要点](seo/2026-09-27-google-seo-starter-guide.md)（Google 検索セントラル・2025-12-18）

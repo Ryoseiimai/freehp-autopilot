@@ -10,8 +10,8 @@ collected_at: 2026-09-27T05:03:41+09:00
 checked_at: 2026-09-27
 content_hash: a04720c6d1af4b26
 relevance: 8
-status: current
-stale_reason:
+status: stale
+stale_reason: 公開から365日を超えた
 ---
 # Google公式SEOスターターガイドの要点
 
